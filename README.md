@@ -76,7 +76,8 @@ Important:
 ## Installation
 
 ```bash
-cd "/Users/zayd/Documents/My project for resume"
+git clone https://github.com/zaidhk001/ai-hallucination-verifier.git
+cd ai-hallucination-verifier
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
@@ -145,7 +146,7 @@ Typical claim explanations look like:
 
 ## Evaluation
 
-A small sample sanity set is included in [sample_cases.json](/Users/zayd/Documents/My%20project%20for%20resume/sample_cases.json).
+A small sample sanity set is included in [sample_cases.json](sample_cases.json).
 
 Run the quick evaluator with:
 
