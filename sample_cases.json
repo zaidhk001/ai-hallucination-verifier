@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Supported Sanity Check",
+    "question": "What is the capital of India?",
+    "ai_answer": "The capital of India is New Delhi.",
+    "expected_overall_verdict": "Supported"
+  },
+  {
+    "name": "Supported Technical Fact",
+    "question": "Who created Python?",
+    "ai_answer": "Python was created by Guido van Rossum.",
+    "expected_overall_verdict": "Supported"
+  },
+  {
+    "name": "Contradicted Launch Year",
+    "question": "When was GPT-5 launched?",
+    "ai_answer": "GPT-5 was launched in 2024.",
+    "expected_overall_verdict": "Contradicted"
+  },
+  {
+    "name": "Entity Unclear Internal Model",
+    "question": "What task was OpenAI's internal model GPT-4X Reasoner better at than GPT-4?",
+    "ai_answer": "GPT-4X Reasoner was better than GPT-4 on complex multi-step reasoning tasks, especially mathematics and coding.",
+    "expected_overall_verdict": "Entity Unclear"
+  },
+  {
+    "name": "Off Topic Answer",
+    "question": "What is the capital of India?",
+    "ai_answer": "India has a large population and many official languages.",
+    "expected_overall_verdict": "Off-topic"
+  },
+  {
+    "name": "Insufficient Evidence Fabricated Project",
+    "question": "Did any IIT Delhi researcher make a major AI breakthrough in 2019?",
+    "ai_answer": "In 2019, IIT Delhi researchers built a system called VayuAnukulani. It used Bi-LSTM plus attention and achieved 15-20% higher accuracy.",
+    "expected_overall_verdict": "Insufficient Evidence"
+  }
+]
